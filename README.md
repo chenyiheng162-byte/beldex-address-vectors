@@ -16,14 +16,15 @@ Run on 2026-12-24 with the versions pinned in `package.json` and `scripts/fetch-
 | `@bdxi/web3js` 1.0.2, `checkAddress` | 16 of 24 (no devnet support) | refuses all mainnet integrated and subaddress vectors |
 | `beldex-js-address-validator` | 36 of 36 | accepts 11 of 29 invalid addresses |
 | `beldex-python-address-generator` | 28 of 36 | wrong keys and wrong integrated addresses on mainnet; accepts 5 of 29 invalid |
-| `beldex-java-address-validator` | not run yet | adapter written, runs in CI |
-| `beldex-rs` | not run yet | adapter written, runs in CI |
+| `beldex-java-address-validator`, released jar | 36 of 36 | accepts the same 11 of 29 invalid addresses |
+| `beldex-rs` | not run yet, runs in CI | from its source: writes mainnet standard addresses that the core rejects |
 
 Details:
 
-1. **web3js cannot send to a valid mainnet integrated address or subaddress.** `checkAddress` expects every mainnet address to start with `bx`. Only standard addresses do: integrated ones start with `4` and subaddresses with `8`. `sendTransaction` calls `checkAddress` first, so the request never reaches the wallet, although `docs/PROTOCOL.md` says both forms are supported. `test/web3js-send.test.js` shows it with a stub wallet. A fix with tests is in [`patches/`](patches/bdx-web3js-mainnet-addresses.patch).
+1. **web3js cannot send to a valid mainnet integrated address or subaddress.** `checkAddress` expects every mainnet address to start with `bx`. Only standard addresses do: integrated ones start with `4` and subaddresses with `8`. `sendTransaction` calls `checkAddress` first, so the request never reaches the wallet, although `docs/PROTOCOL.md` says both forms are supported. `test/web3js-send.test.js` shows it with a stub wallet. The wallet extension refuses the separate `paymentId` field and answers "use an integrated address", so on mainnet a shop using the SDK has no way to attach an order number to a payment. A fix with tests is in [`patches/`](patches/bdx-web3js-mainnet-addresses.patch).
 2. **The Python library reads mainnet standard addresses one byte off.** The mainnet prefix 209 is a varint and takes two bytes (`d1 01`). The library skips one, so `spend_key()` and `view_key()` return wrong values. `with_payment_id()` then builds an integrated address with a correct checksum and the wrong keys (the core accepts one of the four made from these vectors, so money could be sent there and lost), and `base_address()` fails on mainnet.
-3. **The JavaScript validator stops at the checksum.** It accepts addresses whose payload has the wrong size, whose keys are not curve points, or whose base58 block overflows 64 bits.
+3. **The JavaScript and Java validators stop at the checksum.** Both accept addresses whose payload has the wrong size, whose keys are not curve points, or whose base58 block overflows 64 bits.
+4. **The Rust library writes mainnet standard addresses with a one-byte prefix.** This comes from reading the source, not from a run. `Address::as_bytes` puts `d1` where the format needs `d1 01`. Repeating its steps on a key pair from this set gives exactly the vector `prefix-209-one-byte`, which the core rejects. An app that shows such an address cannot be paid.
 
 `checkAddress` documents that it checks only alphabet, prefix and length, so the runner counts the bad checksums it accepts as a stated limit, not as a mistake.
 
@@ -69,7 +70,7 @@ python3 -m venv .venv && .venv/bin/pip install pynacl pycryptodomex
 node scripts/conformance.mjs  # implementations that are not installed are skipped
 ```
 
-For Rust, run `cargo build --manifest-path adapters/rust/Cargo.toml` first. For Java, install JDK 17. CI runs all of them.
+For Rust, run `cargo build --manifest-path adapters/rust/Cargo.toml` first. For Java, install JDK 17. CI runs all of them, and also type-checks and tests web3js with the patch applied.
 
 ## Limits
 

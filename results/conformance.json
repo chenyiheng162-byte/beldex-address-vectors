@@ -256,5 +256,72 @@
     "detail": "spend key y coordinate is p + 1"
    }
   ]
+ },
+ "java": {
+  "count": {
+   "valid": 36,
+   "validOk": 36,
+   "invalid": 29,
+   "invalidOk": 18,
+   "limit": 0,
+   "skipped": 0
+  },
+  "findings": [
+   {
+    "id": "overflow-alias",
+    "kind": "accepts-invalid",
+    "detail": "second spelling of mainnet-standard-0: one block carries an extra 2^64"
+   },
+   {
+    "id": "prefix-209-one-byte",
+    "kind": "accepts-invalid",
+    "detail": "prefix 209 written as one byte instead of the varint d1 01"
+   },
+   {
+    "id": "payload-short",
+    "kind": "accepts-invalid",
+    "detail": "correct checksum, view key one byte short"
+   },
+   {
+    "id": "payload-long",
+    "kind": "accepts-invalid",
+    "detail": "correct checksum, one extra byte"
+   },
+   {
+    "id": "payload-only-prefix",
+    "kind": "accepts-invalid",
+    "detail": "correct checksum, no keys"
+   },
+   {
+    "id": "payload-standard-with-id",
+    "kind": "accepts-invalid",
+    "detail": "standard prefix followed by a payment id"
+   },
+   {
+    "id": "payload-integrated-no-id",
+    "kind": "accepts-invalid",
+    "detail": "integrated prefix without a payment id"
+   },
+   {
+    "id": "payload-subaddress-with-id",
+    "kind": "accepts-invalid",
+    "detail": "subaddress prefix followed by a payment id"
+   },
+   {
+    "id": "key-spend-off-curve",
+    "kind": "accepts-invalid",
+    "detail": "spend key is not a curve point"
+   },
+   {
+    "id": "key-view-off-curve",
+    "kind": "accepts-invalid",
+    "detail": "view key is not a curve point"
+   },
+   {
+    "id": "key-not-canonical",
+    "kind": "accepts-invalid",
+    "detail": "spend key y coordinate is p + 1"
+   }
+  ]
  }
 }

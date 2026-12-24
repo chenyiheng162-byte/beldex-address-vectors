@@ -1,3 +1,30 @@
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index a6aad23..16ca04c 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -22,6 +22,10 @@
+   `sendTransaction` addresses before dispatch. The react-demo shows a network
+   badge and a testnet notice.
+ 
++### Fixed
++- `checkAddress()` and `sendTransaction()` accept mainnet integrated (`4…`) and
++  subaddress (`8…`) forms. They were refused as an unrecognized prefix.
++
+ ## 1.0.0 — 2026-09-29
+ 
+ First public release on npm as `@bdxi/web3js` (previously `bdx-web3js`).
+diff --git a/README.md b/README.md
+index 9bc534e..70d0804 100644
+--- a/README.md
++++ b/README.md
+@@ -184,6 +184,7 @@ if (r.status === 'confirmed') {
+ toAtomic('1.25')            // 1250000000n  (display BDX → atomic)
+ fromAtomic(1250000000n)     // '1.25'       (atomic → display BDX)
+ checkAddress('bx…')              // { valid, kind: 'standard' | 'integrated', network: 'mainnet', reason? }
++checkAddress('4…')               // mainnet integrated; '8…' is a mainnet subaddress (kind 'standard')
+ checkAddress('9…', 'testnet')    // testnet shapes ('9…'/'A…'/'B…') supported; second arg
+                                  // enforces the expected chain (cross-network ⇒ invalid)
+ ```
 diff --git a/src/address.ts b/src/address.ts
 index d666893..23db1dd 100644
 --- a/src/address.ts
