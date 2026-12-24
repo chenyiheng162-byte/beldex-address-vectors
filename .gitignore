@@ -1,0 +1,5 @@
+node_modules/
+upstream/
+.venv/
+__pycache__/
+adapters/rust/target/

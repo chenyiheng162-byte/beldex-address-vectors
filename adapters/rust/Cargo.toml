@@ -1,0 +1,11 @@
+[package]
+name = "beldex-rs-adapter"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+beldex = { path = "../../upstream/beldex-rs" }
+hex = "0.4"
+
+[workspace]

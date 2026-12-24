@@ -1,0 +1,20 @@
+{
+  "name": "beldex-address-vectors",
+  "version": "0.1.0",
+  "description": "Test vectors and a conformance runner for Beldex address validators",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "exports": { ".": "./src/index.js", "./vectors": "./vectors/addresses.json" },
+  "scripts": {
+    "test": "node --test",
+    "generate": "node scripts/generate.mjs",
+    "fetch": "sh scripts/fetch-upstream.sh",
+    "conformance": "node scripts/conformance.mjs"
+  },
+  "devDependencies": {
+    "@bdxi/beldex-app-bridge": "3.0.2",
+    "@bdxi/web3js": "1.0.2"
+  }
+}

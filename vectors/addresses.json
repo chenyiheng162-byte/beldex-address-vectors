@@ -1,0 +1,545 @@
+{
+ "warning": "Test data. The private keys are public. Never send funds to these addresses.",
+ "source": "Prefixes from src/cryptonote_config.h in Beldex-Coin/beldex",
+ "vectors": [
+  {
+   "id": "mainnet-standard-0",
+   "address": "bxdsBMHpQR3Sr7uRuNAuNCCBYGDVvBskiF4GnV668dA8UEpMknGw46eNJ5aa5vgdWF143dca1mPHp8tmJaJw2sPy33xpHtfJh",
+   "valid": true,
+   "network": "mainnet",
+   "type": "standard",
+   "spend": "f2900d3b90069a87451c8076ee5542d9def39fdc29cf5409aeb09f581c29a2d8",
+   "view": "be2fad4549f37f4fb0662712a15800505cb8181bf2272f2fa1536d905824eee4"
+  },
+  {
+   "id": "mainnet-standard-1",
+   "address": "bxc3hnRUwoYMQZkv9W62cV7z5c9ENsVfNAvrixRSWpiWdqAQXQdnib78ZpE2mRfkcYfizni8MMmLw91QKWj2dMir37PdKGtWw",
+   "valid": true,
+   "network": "mainnet",
+   "type": "standard",
+   "spend": "1ec0a4b528fb7a0050c3b782b48629c1600ceafe47613b5bebc53c3f145bdc31",
+   "view": "c8a5d83fa9262d3b94b5c9b7e9c9e7842042d457a2342fdecd327e87a07bf5c7"
+  },
+  {
+   "id": "mainnet-standard-2",
+   "address": "bxcETpDR2GU7omRdyQzw66CYbFm9wauGq9BnHrPEvrfA3ioWTWC3boXPHiQCHGYiPg23f6j1CNujXQRbbRyE321z1zL3vKPAt",
+   "valid": true,
+   "network": "mainnet",
+   "type": "standard",
+   "spend": "345bc70d058528b13848e5a08e1745056333047b366e30f0ae6c6f5be7a11044",
+   "view": "21409a0f3372854093c799ba5fef0640a26f035ec2ea8c0b1c821e194f7d731f"
+  },
+  {
+   "id": "mainnet-standard-3",
+   "address": "bxckBoECmD7GykYmZMhaYQE1RhA7sfyaAJ8JfB4TM8H5NA8mthPWv5AiabdSJi3RmSZxZkv76VZfHAJRbrUHPH822daiPtCx5",
+   "valid": true,
+   "network": "mainnet",
+   "type": "standard",
+   "spend": "700c66af94365f876b96681297c14dc40bdaaaad80736663a90cd90bd7c07e7e",
+   "view": "093892ea620df8960dde6a6d9731c50b07cecf35115c379a82b44b0fb967bdee"
+  },
+  {
+   "id": "mainnet-integrated-0",
+   "address": "4LWvHWGfbZKPdHiEE97w6ydSd11pVBDc72cw1gy7xr9wdFgK3k1qAZUEL5rYMXcqrFEScbziNuPDG8y5CZf6ZFQqf8vsDdRB1YxU1T9d1L",
+   "valid": true,
+   "network": "mainnet",
+   "type": "integrated",
+   "spend": "f2900d3b90069a87451c8076ee5542d9def39fdc29cf5409aeb09f581c29a2d8",
+   "view": "be2fad4549f37f4fb0662712a15800505cb8181bf2272f2fa1536d905824eee4",
+   "paymentId": "0123456789abcdef"
+  },
+  {
+   "id": "mainnet-integrated-1",
+   "address": "4CVNcS6n8rm144WuP6F9rpZLywFStoJFkGNkRQbihTLP9KxyNboNZmEAy1YTtjtdsCP6nhVbQGRpaeGTLk1nnGk4aHYrmdxA1Ew15QyVUz",
+   "valid": true,
+   "network": "mainnet",
+   "type": "integrated",
+   "spend": "1ec0a4b528fb7a0050c3b782b48629c1600ceafe47613b5bebc53c3f145bdc31",
+   "view": "c8a5d83fa9262d3b94b5c9b7e9c9e7842042d457a2342fdecd327e87a07bf5c7",
+   "paymentId": "0000000000000000"
+  },
+  {
+   "id": "mainnet-integrated-2",
+   "address": "4DJrxLqTqhhWeFmg3uuBsi1uGQ3hmzw59hFuox2TkKu9CPwpyTk9zX6BoUrvXT4RvDBp351yU5mmM2ro4QLz6ane6MSXSqCnTZYVsKpp2b",
+   "valid": true,
+   "network": "mainnet",
+   "type": "integrated",
+   "spend": "345bc70d058528b13848e5a08e1745056333047b366e30f0ae6c6f5be7a11044",
+   "view": "21409a0f3372854093c799ba5fef0640a26f035ec2ea8c0b1c821e194f7d731f",
+   "paymentId": "ffffffffffffffff"
+  },
+  {
+   "id": "mainnet-integrated-3",
+   "address": "4Fa4FzKMNsxPekHCBxT14YZnttuPWEbedHfq9z5WHRzdN5i2FXb1dgsS6iP6H4jjg82r1ZW73sRT4SqwsPjvUf5vgxmono6FGW62z2k5rN",
+   "valid": true,
+   "network": "mainnet",
+   "type": "integrated",
+   "spend": "700c66af94365f876b96681297c14dc40bdaaaad80736663a90cd90bd7c07e7e",
+   "view": "093892ea620df8960dde6a6d9731c50b07cecf35115c379a82b44b0fb967bdee",
+   "paymentId": "ea2e41db80b83311"
+  },
+  {
+   "id": "mainnet-subaddress-0",
+   "address": "8BePc571aiDPdHiEE97w6ydSd11pVBDc72cw1gy7xr9wdFgK3k1qAZUEL5rYMXcqrFEScbziNuPDG8y5CZf6ZFQqSq8qNv7",
+   "valid": true,
+   "network": "mainnet",
+   "type": "subaddress",
+   "spend": "f2900d3b90069a87451c8076ee5542d9def39fdc29cf5409aeb09f581c29a2d8",
+   "view": "be2fad4549f37f4fb0662712a15800505cb8181bf2272f2fa1536d905824eee4"
+  },
+  {
+   "id": "mainnet-subaddress-1",
+   "address": "83cqvzw881f144WuP6F9rpZLywFStoJFkGNkRQbihTLP9KxyNboNZmEAy1YTtjtdsCP6nhVbQGRpaeGTLk1nnGk4PVqcW7L",
+   "valid": true,
+   "network": "mainnet",
+   "type": "subaddress",
+   "spend": "1ec0a4b528fb7a0050c3b782b48629c1600ceafe47613b5bebc53c3f145bdc31",
+   "view": "c8a5d83fa9262d3b94b5c9b7e9c9e7842042d457a2342fdecd327e87a07bf5c7"
+  },
+  {
+   "id": "mainnet-subaddress-2",
+   "address": "84SLGufoprbWeFmg3uuBsi1uGQ3hmzw59hFuox2TkKu9CPwpyTk9zX6BoUrvXT4RvDBp351yU5mmM2ro4QLz6ane4a7AHLc",
+   "valid": true,
+   "network": "mainnet",
+   "type": "subaddress",
+   "spend": "345bc70d058528b13848e5a08e1745056333047b366e30f0ae6c6f5be7a11044",
+   "view": "21409a0f3372854093c799ba5fef0640a26f035ec2ea8c0b1c821e194f7d731f"
+  },
+  {
+   "id": "mainnet-subaddress-3",
+   "address": "86hXaZ9hN2rPekHCBxT14YZnttuPWEbedHfq9z5WHRzdN5i2FXb1dgsS6iP6H4jjg82r1ZW73sRT4SqwsPjvUf5vTsxxEiF",
+   "valid": true,
+   "network": "mainnet",
+   "type": "subaddress",
+   "spend": "700c66af94365f876b96681297c14dc40bdaaaad80736663a90cd90bd7c07e7e",
+   "view": "093892ea620df8960dde6a6d9731c50b07cecf35115c379a82b44b0fb967bdee"
+  },
+  {
+   "id": "testnet-standard-0",
+   "address": "A2Mnkx7SGeuPdHiEE97w6ydSd11pVBDc72cw1gy7xr9wdFgK3k1qAZUEL5rYMXcqrFEScbziNuPDG8y5CZf6ZFQqSjVFFTX",
+   "valid": true,
+   "network": "testnet",
+   "type": "standard",
+   "spend": "f2900d3b90069a87451c8076ee5542d9def39fdc29cf5409aeb09f581c29a2d8",
+   "view": "be2fad4549f37f4fb0662712a15800505cb8181bf2272f2fa1536d905824eee4"
+  },
+  {
+   "id": "testnet-standard-1",
+   "address": "9tLF5swYoxM144WuP6F9rpZLywFStoJFkGNkRQbihTLP9KxyNboNZmEAy1YTtjtdsCP6nhVbQGRpaeGTLk1nnGk4PU26frC",
+   "valid": true,
+   "network": "testnet",
+   "type": "standard",
+   "spend": "1ec0a4b528fb7a0050c3b782b48629c1600ceafe47613b5bebc53c3f145bdc31",
+   "view": "c8a5d83fa9262d3b94b5c9b7e9c9e7842042d457a2342fdecd327e87a07bf5c7"
+  },
+  {
+   "id": "testnet-standard-2",
+   "address": "9u9jRngEWoHWeFmg3uuBsi1uGQ3hmzw59hFuox2TkKu9CPwpyTk9zX6BoUrvXT4RvDBp351yU5mmM2ro4QLz6ane4VsNgBq",
+   "valid": true,
+   "network": "testnet",
+   "type": "standard",
+   "spend": "345bc70d058528b13848e5a08e1745056333047b366e30f0ae6c6f5be7a11044",
+   "view": "21409a0f3372854093c799ba5fef0640a26f035ec2ea8c0b1c821e194f7d731f"
+  },
+  {
+   "id": "testnet-standard-3",
+   "address": "9wQvjSA83yYPekHCBxT14YZnttuPWEbedHfq9z5WHRzdN5i2FXb1dgsS6iP6H4jjg82r1ZW73sRT4SqwsPjvUf5vTvUPytm",
+   "valid": true,
+   "network": "testnet",
+   "type": "standard",
+   "spend": "700c66af94365f876b96681297c14dc40bdaaaad80736663a90cd90bd7c07e7e",
+   "view": "093892ea620df8960dde6a6d9731c50b07cecf35115c379a82b44b0fb967bdee"
+  },
+  {
+   "id": "testnet-integrated-0",
+   "address": "AC4TmkvvsvRPdHiEE97w6ydSd11pVBDc72cw1gy7xr9wdFgK3k1qAZUEL5rYMXcqrFEScbziNuPDG8y5CZf6ZFQqf8vsDdRB1YxTyR5thR",
+   "valid": true,
+   "network": "testnet",
+   "type": "integrated",
+   "spend": "f2900d3b90069a87451c8076ee5542d9def39fdc29cf5409aeb09f581c29a2d8",
+   "view": "be2fad4549f37f4fb0662712a15800505cb8181bf2272f2fa1536d905824eee4",
+   "paymentId": "0123456789abcdef"
+  },
+  {
+   "id": "testnet-integrated-1",
+   "address": "A42v6gm3RDs144WuP6F9rpZLywFStoJFkGNkRQbihTLP9KxyNboNZmEAy1YTtjtdsCP6nhVbQGRpaeGTLk1nnGk4aHYrmdxA1Ew12eL4gp",
+   "valid": true,
+   "network": "testnet",
+   "type": "integrated",
+   "spend": "1ec0a4b528fb7a0050c3b782b48629c1600ceafe47613b5bebc53c3f145bdc31",
+   "view": "c8a5d83fa9262d3b94b5c9b7e9c9e7842042d457a2342fdecd327e87a07bf5c7",
+   "paymentId": "0000000000000000"
+  },
+  {
+   "id": "testnet-integrated-2",
+   "address": "A4rQSbVj84oWeFmg3uuBsi1uGQ3hmzw59hFuox2TkKu9CPwpyTk9zX6BoUrvXT4RvDBp351yU5mmM2ro4QLz6ane6MSXSqCnTZYVp2YtpP",
+   "valid": true,
+   "network": "testnet",
+   "type": "integrated",
+   "spend": "345bc70d058528b13848e5a08e1745056333047b366e30f0ae6c6f5be7a11044",
+   "view": "21409a0f3372854093c799ba5fef0640a26f035ec2ea8c0b1c821e194f7d731f",
+   "paymentId": "ffffffffffffffff"
+  },
+  {
+   "id": "testnet-integrated-3",
+   "address": "A77bkEycfF4PekHCBxT14YZnttuPWEbedHfq9z5WHRzdN5i2FXb1dgsS6iP6H4jjg82r1ZW73sRT4SqwsPjvUf5vgxmono6FGW632LMVw8",
+   "valid": true,
+   "network": "testnet",
+   "type": "integrated",
+   "spend": "700c66af94365f876b96681297c14dc40bdaaaad80736663a90cd90bd7c07e7e",
+   "view": "093892ea620df8960dde6a6d9731c50b07cecf35115c379a82b44b0fb967bdee",
+   "paymentId": "ea2e41db80b83311"
+  },
+  {
+   "id": "testnet-subaddress-0",
+   "address": "BhNWu2JNML5PdHiEE97w6ydSd11pVBDc72cw1gy7xr9wdFgK3k1qAZUEL5rYMXcqrFEScbziNuPDG8y5CZf6ZFQqSpkAzPw",
+   "valid": true,
+   "network": "testnet",
+   "type": "subaddress",
+   "spend": "f2900d3b90069a87451c8076ee5542d9def39fdc29cf5409aeb09f581c29a2d8",
+   "view": "be2fad4549f37f4fb0662712a15800505cb8181bf2272f2fa1536d905824eee4"
+  },
+  {
+   "id": "testnet-subaddress-1",
+   "address": "BZLyDx8UtdX144WuP6F9rpZLywFStoJFkGNkRQbihTLP9KxyNboNZmEAy1YTtjtdsCP6nhVbQGRpaeGTLk1nnGk4PWNpotX",
+   "valid": true,
+   "network": "testnet",
+   "type": "subaddress",
+   "spend": "1ec0a4b528fb7a0050c3b782b48629c1600ceafe47613b5bebc53c3f145bdc31",
+   "view": "c8a5d83fa9262d3b94b5c9b7e9c9e7842042d457a2342fdecd327e87a07bf5c7"
+  },
+  {
+   "id": "testnet-subaddress-2",
+   "address": "BaATZrsAbUTWeFmg3uuBsi1uGQ3hmzw59hFuox2TkKu9CPwpyTk9zX6BoUrvXT4RvDBp351yU5mmM2ro4QLz6ane4WrUNQk",
+   "valid": true,
+   "network": "testnet",
+   "type": "subaddress",
+   "spend": "345bc70d058528b13848e5a08e1745056333047b366e30f0ae6c6f5be7a11044",
+   "view": "21409a0f3372854093c799ba5fef0640a26f035ec2ea8c0b1c821e194f7d731f"
+  },
+  {
+   "id": "testnet-subaddress-3",
+   "address": "BcResWM48eiPekHCBxT14YZnttuPWEbedHfq9z5WHRzdN5i2FXb1dgsS6iP6H4jjg82r1ZW73sRT4SqwsPjvUf5vTwPv6VY",
+   "valid": true,
+   "network": "testnet",
+   "type": "subaddress",
+   "spend": "700c66af94365f876b96681297c14dc40bdaaaad80736663a90cd90bd7c07e7e",
+   "view": "093892ea620df8960dde6a6d9731c50b07cecf35115c379a82b44b0fb967bdee"
+  },
+  {
+   "id": "devnet-standard-0",
+   "address": "5B2HMYN8dtuPdHiEE97w6ydSd11pVBDc72cw1gy7xr9wdFgK3k1qAZUEL5rYMXcqrFEScbziNuPDG8y5CZf6ZFQqSj7bgEx",
+   "valid": true,
+   "network": "devnet",
+   "type": "standard",
+   "spend": "f2900d3b90069a87451c8076ee5542d9def39fdc29cf5409aeb09f581c29a2d8",
+   "view": "be2fad4549f37f4fb0662712a15800505cb8181bf2272f2fa1536d905824eee4"
+  },
+  {
+   "id": "devnet-standard-1",
+   "address": "52zjgUCFBCM144WuP6F9rpZLywFStoJFkGNkRQbihTLP9KxyNboNZmEAy1YTtjtdsCP6nhVbQGRpaeGTLk1nnGk4PU1pvKH",
+   "valid": true,
+   "network": "devnet",
+   "type": "standard",
+   "spend": "1ec0a4b528fb7a0050c3b782b48629c1600ceafe47613b5bebc53c3f145bdc31",
+   "view": "c8a5d83fa9262d3b94b5c9b7e9c9e7842042d457a2342fdecd327e87a07bf5c7"
+  },
+  {
+   "id": "devnet-standard-2",
+   "address": "53pE2Nvvt3HWeFmg3uuBsi1uGQ3hmzw59hFuox2TkKu9CPwpyTk9zX6BoUrvXT4RvDBp351yU5mmM2ro4QLz6ane4Y3CadP",
+   "valid": true,
+   "network": "devnet",
+   "type": "standard",
+   "spend": "345bc70d058528b13848e5a08e1745056333047b366e30f0ae6c6f5be7a11044",
+   "view": "21409a0f3372854093c799ba5fef0640a26f035ec2ea8c0b1c821e194f7d731f"
+  },
+  {
+   "id": "devnet-standard-3",
+   "address": "565RL2QpRDYPekHCBxT14YZnttuPWEbedHfq9z5WHRzdN5i2FXb1dgsS6iP6H4jjg82r1ZW73sRT4SqwsPjvUf5vTtRQHae",
+   "valid": true,
+   "network": "devnet",
+   "type": "standard",
+   "spend": "700c66af94365f876b96681297c14dc40bdaaaad80736663a90cd90bd7c07e7e",
+   "view": "093892ea620df8960dde6a6d9731c50b07cecf35115c379a82b44b0fb967bdee"
+  },
+  {
+   "id": "devnet-integrated-0",
+   "address": "5LixNMBdFARPdHiEE97w6ydSd11pVBDc72cw1gy7xr9wdFgK3k1qAZUEL5rYMXcqrFEScbziNuPDG8y5CZf6ZFQqf8vsDdRB1YxTzuBgYX",
+   "valid": true,
+   "network": "devnet",
+   "type": "integrated",
+   "spend": "f2900d3b90069a87451c8076ee5542d9def39fdc29cf5409aeb09f581c29a2d8",
+   "view": "be2fad4549f37f4fb0662712a15800505cb8181bf2272f2fa1536d905824eee4",
+   "paymentId": "0123456789abcdef"
+  },
+  {
+   "id": "devnet-integrated-1",
+   "address": "5ChQhH1jnTs144WuP6F9rpZLywFStoJFkGNkRQbihTLP9KxyNboNZmEAy1YTtjtdsCP6nhVbQGRpaeGTLk1nnGk4aHYrmdxA1Ew13B6rBg",
+   "valid": true,
+   "network": "devnet",
+   "type": "integrated",
+   "spend": "1ec0a4b528fb7a0050c3b782b48629c1600ceafe47613b5bebc53c3f145bdc31",
+   "view": "c8a5d83fa9262d3b94b5c9b7e9c9e7842042d457a2342fdecd327e87a07bf5c7",
+   "paymentId": "0000000000000000"
+  },
+  {
+   "id": "devnet-integrated-2",
+   "address": "5DWu3BkRVJoWeFmg3uuBsi1uGQ3hmzw59hFuox2TkKu9CPwpyTk9zX6BoUrvXT4RvDBp351yU5mmM2ro4QLz6ane6MSXSqCnTZYVrSKnd2",
+   "valid": true,
+   "network": "devnet",
+   "type": "integrated",
+   "spend": "345bc70d058528b13848e5a08e1745056333047b366e30f0ae6c6f5be7a11044",
+   "view": "21409a0f3372854093c799ba5fef0640a26f035ec2ea8c0b1c821e194f7d731f",
+   "paymentId": "ffffffffffffffff"
+  },
+  {
+   "id": "devnet-integrated-3",
+   "address": "5Fn6LqEK2V4PekHCBxT14YZnttuPWEbedHfq9z5WHRzdN5i2FXb1dgsS6iP6H4jjg82r1ZW73sRT4SqwsPjvUf5vgxmono6FGW62yBBSRA",
+   "valid": true,
+   "network": "devnet",
+   "type": "integrated",
+   "spend": "700c66af94365f876b96681297c14dc40bdaaaad80736663a90cd90bd7c07e7e",
+   "view": "093892ea620df8960dde6a6d9731c50b07cecf35115c379a82b44b0fb967bdee",
+   "paymentId": "ea2e41db80b83311"
+  },
+  {
+   "id": "devnet-subaddress-0",
+   "address": "7BSMXEC3w77PdHiEE97w6ydSd11pVBDc72cw1gy7xr9wdFgK3k1qAZUEL5rYMXcqrFEScbziNuPDG8y5CZf6ZFQqSpeKaHP",
+   "valid": true,
+   "network": "devnet",
+   "type": "subaddress",
+   "spend": "f2900d3b90069a87451c8076ee5542d9def39fdc29cf5409aeb09f581c29a2d8",
+   "view": "be2fad4549f37f4fb0662712a15800505cb8181bf2272f2fa1536d905824eee4"
+  },
+  {
+   "id": "devnet-subaddress-1",
+   "address": "73QorA2AUQZ144WuP6F9rpZLywFStoJFkGNkRQbihTLP9KxyNboNZmEAy1YTtjtdsCP6nhVbQGRpaeGTLk1nnGk4PTTBL9t",
+   "valid": true,
+   "network": "devnet",
+   "type": "subaddress",
+   "spend": "1ec0a4b528fb7a0050c3b782b48629c1600ceafe47613b5bebc53c3f145bdc31",
+   "view": "c8a5d83fa9262d3b94b5c9b7e9c9e7842042d457a2342fdecd327e87a07bf5c7"
+  },
+  {
+   "id": "devnet-subaddress-2",
+   "address": "74EJC4krBFVWeFmg3uuBsi1uGQ3hmzw59hFuox2TkKu9CPwpyTk9zX6BoUrvXT4RvDBp351yU5mmM2ro4QLz6ane4Yo37gy",
+   "valid": true,
+   "network": "devnet",
+   "type": "subaddress",
+   "spend": "345bc70d058528b13848e5a08e1745056333047b366e30f0ae6c6f5be7a11044",
+   "view": "21409a0f3372854093c799ba5fef0640a26f035ec2ea8c0b1c821e194f7d731f"
+  },
+  {
+   "id": "devnet-subaddress-3",
+   "address": "76VVViEjiRkPekHCBxT14YZnttuPWEbedHfq9z5WHRzdN5i2FXb1dgsS6iP6H4jjg82r1ZW73sRT4SqwsPjvUf5vTsVhGtw",
+   "valid": true,
+   "network": "devnet",
+   "type": "subaddress",
+   "spend": "700c66af94365f876b96681297c14dc40bdaaaad80736663a90cd90bd7c07e7e",
+   "view": "093892ea620df8960dde6a6d9731c50b07cecf35115c379a82b44b0fb967bdee"
+  },
+  {
+   "id": "empty",
+   "address": "",
+   "valid": false,
+   "error": "empty",
+   "note": "empty string"
+  },
+  {
+   "id": "typo-mainnet-standard",
+   "address": "bxdsBMHpQR3Sr7uRuNAuNCCBYGDVvBskiF4GnV668dA8UEpMknHw46eNJ5aa5vgdWF143dca1mPHp8tmJaJw2sPy33xpHtfJh",
+   "valid": false,
+   "error": "checksum",
+   "note": "one character changed in the middle"
+  },
+  {
+   "id": "cut-mainnet-standard",
+   "address": "bxdsBMHpQR3Sr7uRuNAuNCCBYGDVvBskiF4GnV668dA8UEpMknGw46eNJ5aa5vgdWF143dca1mPHp8tmJaJw2sPy33xpHtfJ",
+   "valid": false,
+   "error": "length",
+   "note": "last character missing"
+  },
+  {
+   "id": "extra-mainnet-standard",
+   "address": "bxdsBMHpQR3Sr7uRuNAuNCCBYGDVvBskiF4GnV668dA8UEpMknGw46eNJ5aa5vgdWF143dca1mPHp8tmJaJw2sPy33xpHtfJh1",
+   "valid": false,
+   "error": "checksum",
+   "note": "one character added at the end"
+  },
+  {
+   "id": "typo-mainnet-integrated",
+   "address": "4LWvHWGfbZKPdHiEE97w6ydSd11pVBDc72cw1gy7xr9wdFgK3k2qAZUEL5rYMXcqrFEScbziNuPDG8y5CZf6ZFQqf8vsDdRB1YxU1T9d1L",
+   "valid": false,
+   "error": "checksum",
+   "note": "one character changed in the middle"
+  },
+  {
+   "id": "cut-mainnet-integrated",
+   "address": "4LWvHWGfbZKPdHiEE97w6ydSd11pVBDc72cw1gy7xr9wdFgK3k1qAZUEL5rYMXcqrFEScbziNuPDG8y5CZf6ZFQqf8vsDdRB1YxU1T9d1",
+   "valid": false,
+   "error": "overflow",
+   "note": "last character missing"
+  },
+  {
+   "id": "extra-mainnet-integrated",
+   "address": "4LWvHWGfbZKPdHiEE97w6ydSd11pVBDc72cw1gy7xr9wdFgK3k1qAZUEL5rYMXcqrFEScbziNuPDG8y5CZf6ZFQqf8vsDdRB1YxU1T9d1L1",
+   "valid": false,
+   "error": "length",
+   "note": "one character added at the end"
+  },
+  {
+   "id": "typo-mainnet-subaddress",
+   "address": "8BePc571aiDPdHiEE97w6ydSd11pVBDc72cw1gy7xr9wdFgK3k2qAZUEL5rYMXcqrFEScbziNuPDG8y5CZf6ZFQqSq8qNv7",
+   "valid": false,
+   "error": "checksum",
+   "note": "one character changed in the middle"
+  },
+  {
+   "id": "cut-mainnet-subaddress",
+   "address": "8BePc571aiDPdHiEE97w6ydSd11pVBDc72cw1gy7xr9wdFgK3k1qAZUEL5rYMXcqrFEScbziNuPDG8y5CZf6ZFQqSq8qNv",
+   "valid": false,
+   "error": "overflow",
+   "note": "last character missing"
+  },
+  {
+   "id": "extra-mainnet-subaddress",
+   "address": "8BePc571aiDPdHiEE97w6ydSd11pVBDc72cw1gy7xr9wdFgK3k1qAZUEL5rYMXcqrFEScbziNuPDG8y5CZf6ZFQqSq8qNv71",
+   "valid": false,
+   "error": "length",
+   "note": "one character added at the end"
+  },
+  {
+   "id": "typo-testnet-standard",
+   "address": "A2Mnkx7SGeuPdHiEE97w6ydSd11pVBDc72cw1gy7xr9wdFgK3k2qAZUEL5rYMXcqrFEScbziNuPDG8y5CZf6ZFQqSjVFFTX",
+   "valid": false,
+   "error": "checksum",
+   "note": "one character changed in the middle"
+  },
+  {
+   "id": "cut-testnet-standard",
+   "address": "A2Mnkx7SGeuPdHiEE97w6ydSd11pVBDc72cw1gy7xr9wdFgK3k1qAZUEL5rYMXcqrFEScbziNuPDG8y5CZf6ZFQqSjVFFT",
+   "valid": false,
+   "error": "overflow",
+   "note": "last character missing"
+  },
+  {
+   "id": "extra-testnet-standard",
+   "address": "A2Mnkx7SGeuPdHiEE97w6ydSd11pVBDc72cw1gy7xr9wdFgK3k1qAZUEL5rYMXcqrFEScbziNuPDG8y5CZf6ZFQqSjVFFTX1",
+   "valid": false,
+   "error": "length",
+   "note": "one character added at the end"
+  },
+  {
+   "id": "charset-zero",
+   "address": "bxdsBMHpQR3Sr7uRuNAu0CCBYGDVvBskiF4GnV668dA8UEpMknGw46eNJ5aa5vgdWF143dca1mPHp8tmJaJw2sPy33xpHtfJh",
+   "valid": false,
+   "error": "charset",
+   "note": "contains 0, which is not in the alphabet"
+  },
+  {
+   "id": "charset-inner-space",
+   "address": "bxdsBMHpQR3Sr7uRuNAuNCCBYGDVvBskiF4GnV668dA8UEpM knGw46eNJ5aa5vgdWF143dca1mPHp8tmJaJw2sPy33xpHtfJh",
+   "valid": false,
+   "error": "charset",
+   "note": "contains a space"
+  },
+  {
+   "id": "overflow-block",
+   "address": "zzzzzzzzzzzSr7uRuNAuNCCBYGDVvBskiF4GnV668dA8UEpMknGw46eNJ5aa5vgdWF143dca1mPHp8tmJaJw2sPy33xpHtfJh",
+   "valid": false,
+   "error": "overflow",
+   "note": "first block is above 2^64"
+  },
+  {
+   "id": "overflow-alias",
+   "address": "bxdsBMHpQR3Sr7uRuNAuNCw14Tn9YTYF8F4GnV668dA8UEpMknGw46eNJ5aa5vgdWF143dca1mPHp8tmJaJw2sPy33xpHtfJh",
+   "valid": false,
+   "error": "overflow",
+   "note": "second spelling of mainnet-standard-0: one block carries an extra 2^64"
+  },
+  {
+   "id": "prefix-unknown",
+   "address": "4ApFGhTAzHoPdHiEE97w6ydSd11pVBDc72cw1gy7xr9wdFgK3k1qAZUEL5rYMXcqrFEScbziNuPDG8y5CZf6ZFQqSp4qey1",
+   "valid": false,
+   "error": "prefix",
+   "note": "correct checksum, prefix 18 (Monero mainnet)"
+  },
+  {
+   "id": "prefix-209-one-byte",
+   "address": "c7kivsrP8PbPdHiEE97w6ydSd11pVBDc72cw1gy7xr9wdFgK3k1qAZUEL5rYMXcqrFEScbziNuPDG8y5CZf6ZFQqSmnPMib",
+   "valid": false,
+   "error": "prefix",
+   "note": "prefix 209 written as one byte instead of the varint d1 01"
+  },
+  {
+   "id": "prefix-long-varint",
+   "address": "VSFS9zskmpySr7uRuNAuNCCBYGDVvBskiF4GnV668dA8UEpMknGw46eNJ5aa5vgdWF143dca1mPHp8tmJaJw2sPy33xk1eKzp",
+   "valid": false,
+   "error": "prefix",
+   "note": "prefix 42 written as a two-byte varint"
+  },
+  {
+   "id": "payload-short",
+   "address": "bxdsBMHpQR3Sr7uRuNAuNCCBYGDVvBskiF4GnV668dA8UEpMknGw46eNJ5aa5vgdWF143dca1mPHp8tmJaJw2sPyTsUVfsU",
+   "valid": false,
+   "error": "payload",
+   "note": "correct checksum, view key one byte short"
+  },
+  {
+   "id": "payload-long",
+   "address": "bxdsBMHpQR3Sr7uRuNAuNCCBYGDVvBskiF4GnV668dA8UEpMknGw46eNJ5aa5vgdWF143dca1mPHp8tmJaJw2sPyA44uQ9d9hg",
+   "valid": false,
+   "error": "payload",
+   "note": "correct checksum, one extra byte"
+  },
+  {
+   "id": "payload-only-prefix",
+   "address": "2o5dH3mJb",
+   "valid": false,
+   "error": "payload",
+   "note": "correct checksum, no keys"
+  },
+  {
+   "id": "payload-standard-with-id",
+   "address": "bxdsBMHpQR3Sr7uRuNAuNCCBYGDVvBskiF4GnV668dA8UEpMknGw46eNJ5aa5vgdWF143dca1mPHp8tmJaJw2sPygxYESRFL8h82mYv3fMWC",
+   "valid": false,
+   "error": "payload",
+   "note": "standard prefix followed by a payment id"
+  },
+  {
+   "id": "payload-integrated-no-id",
+   "address": "4LWvHWGfbZKPdHiEE97w6ydSd11pVBDc72cw1gy7xr9wdFgK3k1qAZUEL5rYMXcqrFEScbziNuPDG8y5CZf6ZFQqSpxoyji",
+   "valid": false,
+   "error": "payload",
+   "note": "integrated prefix without a payment id"
+  },
+  {
+   "id": "payload-subaddress-with-id",
+   "address": "8BePc571aiDPdHiEE97w6ydSd11pVBDc72cw1gy7xr9wdFgK3k1qAZUEL5rYMXcqrFEScbziNuPDG8y5CZf6ZFQqf8vsDdRB1YxU2d7oNF",
+   "valid": false,
+   "error": "payload",
+   "note": "subaddress prefix followed by a payment id"
+  },
+  {
+   "id": "key-spend-off-curve",
+   "address": "bxboPLy4z8F111111111111111111111111111111111112di1zabdCNJ5aa5vgdWF143dca1mPHp8tmJaJw2sPy33xpDQxjG",
+   "valid": false,
+   "error": "key",
+   "note": "spend key is not a curve point"
+  },
+  {
+   "id": "key-view-off-curve",
+   "address": "bxdsBMHpQR3Sr7uRuNAuNCCBYGDVvBskiF4GnV668dA8UEnk3XdWSXh1111111111111111111111111111111111112AFNJk",
+   "valid": false,
+   "error": "key",
+   "note": "view key is not a curve point"
+  },
+  {
+   "id": "key-not-canonical",
+   "address": "bxdqQT9RZFLjpXCZedGfVQjpXCZedGfVQjpXCZedGfVQjjfJHPjH3KxNJ5aa5vgdWF143dca1mPHp8tmJaJw2sPy33xkonfKn",
+   "valid": false,
+   "error": "key",
+   "note": "spend key y coordinate is p + 1"
+  }
+ ]
+}

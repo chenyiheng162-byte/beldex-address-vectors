@@ -1,0 +1,260 @@
+{
+ "core": {
+  "count": {
+   "valid": 36,
+   "validOk": 36,
+   "invalid": 29,
+   "invalidOk": 29,
+   "limit": 0,
+   "skipped": 0
+  },
+  "findings": []
+ },
+ "reference": {
+  "count": {
+   "valid": 36,
+   "validOk": 36,
+   "invalid": 29,
+   "invalidOk": 29,
+   "limit": 0,
+   "skipped": 0
+  },
+  "findings": []
+ },
+ "web3js": {
+  "count": {
+   "valid": 24,
+   "validOk": 16,
+   "invalid": 29,
+   "invalidOk": 16,
+   "limit": 13,
+   "skipped": 12
+  },
+  "findings": [
+   {
+    "id": "mainnet-integrated-0",
+    "kind": "rejects-valid",
+    "detail": "unrecognized network prefix (mainnet \"bx…\", testnet \"9…\"/\"A…\"/\"B…\")"
+   },
+   {
+    "id": "mainnet-integrated-1",
+    "kind": "rejects-valid",
+    "detail": "unrecognized network prefix (mainnet \"bx…\", testnet \"9…\"/\"A…\"/\"B…\")"
+   },
+   {
+    "id": "mainnet-integrated-2",
+    "kind": "rejects-valid",
+    "detail": "unrecognized network prefix (mainnet \"bx…\", testnet \"9…\"/\"A…\"/\"B…\")"
+   },
+   {
+    "id": "mainnet-integrated-3",
+    "kind": "rejects-valid",
+    "detail": "unrecognized network prefix (mainnet \"bx…\", testnet \"9…\"/\"A…\"/\"B…\")"
+   },
+   {
+    "id": "mainnet-subaddress-0",
+    "kind": "rejects-valid",
+    "detail": "unrecognized network prefix (mainnet \"bx…\", testnet \"9…\"/\"A…\"/\"B…\")"
+   },
+   {
+    "id": "mainnet-subaddress-1",
+    "kind": "rejects-valid",
+    "detail": "unrecognized network prefix (mainnet \"bx…\", testnet \"9…\"/\"A…\"/\"B…\")"
+   },
+   {
+    "id": "mainnet-subaddress-2",
+    "kind": "rejects-valid",
+    "detail": "unrecognized network prefix (mainnet \"bx…\", testnet \"9…\"/\"A…\"/\"B…\")"
+   },
+   {
+    "id": "mainnet-subaddress-3",
+    "kind": "rejects-valid",
+    "detail": "unrecognized network prefix (mainnet \"bx…\", testnet \"9…\"/\"A…\"/\"B…\")"
+   }
+  ]
+ },
+ "js": {
+  "count": {
+   "valid": 36,
+   "validOk": 36,
+   "invalid": 29,
+   "invalidOk": 18,
+   "limit": 0,
+   "skipped": 0
+  },
+  "findings": [
+   {
+    "id": "overflow-alias",
+    "kind": "accepts-invalid",
+    "detail": "second spelling of mainnet-standard-0: one block carries an extra 2^64"
+   },
+   {
+    "id": "prefix-209-one-byte",
+    "kind": "accepts-invalid",
+    "detail": "prefix 209 written as one byte instead of the varint d1 01"
+   },
+   {
+    "id": "payload-short",
+    "kind": "accepts-invalid",
+    "detail": "correct checksum, view key one byte short"
+   },
+   {
+    "id": "payload-long",
+    "kind": "accepts-invalid",
+    "detail": "correct checksum, one extra byte"
+   },
+   {
+    "id": "payload-only-prefix",
+    "kind": "accepts-invalid",
+    "detail": "correct checksum, no keys"
+   },
+   {
+    "id": "payload-standard-with-id",
+    "kind": "accepts-invalid",
+    "detail": "standard prefix followed by a payment id"
+   },
+   {
+    "id": "payload-integrated-no-id",
+    "kind": "accepts-invalid",
+    "detail": "integrated prefix without a payment id"
+   },
+   {
+    "id": "payload-subaddress-with-id",
+    "kind": "accepts-invalid",
+    "detail": "subaddress prefix followed by a payment id"
+   },
+   {
+    "id": "key-spend-off-curve",
+    "kind": "accepts-invalid",
+    "detail": "spend key is not a curve point"
+   },
+   {
+    "id": "key-view-off-curve",
+    "kind": "accepts-invalid",
+    "detail": "view key is not a curve point"
+   },
+   {
+    "id": "key-not-canonical",
+    "kind": "accepts-invalid",
+    "detail": "spend key y coordinate is p + 1"
+   }
+  ]
+ },
+ "python": {
+  "count": {
+   "valid": 36,
+   "validOk": 28,
+   "invalid": 29,
+   "invalidOk": 24,
+   "limit": 0,
+   "skipped": 0
+  },
+  "findings": [
+   {
+    "id": "mainnet-standard-0",
+    "kind": "wrong-spend",
+    "detail": "expected f2900d3b90069a87451c8076ee5542d9def39fdc29cf5409aeb09f581c29a2d8, got 01f2900d3b90069a87451c8076ee5542d9def39fdc29cf5409aeb09f581c29a2"
+   },
+   {
+    "id": "mainnet-standard-0",
+    "kind": "wrong-view",
+    "detail": "expected be2fad4549f37f4fb0662712a15800505cb8181bf2272f2fa1536d905824eee4, got d8be2fad4549f37f4fb0662712a15800505cb8181bf2272f2fa1536d905824ee"
+   },
+   {
+    "id": "mainnet-standard-0",
+    "kind": "wrong-integrated",
+    "detail": "expected 4LWvHWGfbZKPdHiEE97w6ydSd11pVBDc72cw1gy7xr9wdFgK3k1qAZUEL5rYMXcqrFEScbziNuPDG8y5CZf6ZFQqf8vsDdRB1YxU1T9d1L, got 4BQ4Xyi6samSr7uRuNAuNCCBYGDVvBskiF4GnV668dA8UEpMknGw46eNJ5aa5vgdWF143dca1mPHp8tmJaJw2sPygowbMhc76E8TyMu355"
+   },
+   {
+    "id": "mainnet-standard-1",
+    "kind": "wrong-spend",
+    "detail": "expected 1ec0a4b528fb7a0050c3b782b48629c1600ceafe47613b5bebc53c3f145bdc31, got 011ec0a4b528fb7a0050c3b782b48629c1600ceafe47613b5bebc53c3f145bdc"
+   },
+   {
+    "id": "mainnet-standard-1",
+    "kind": "wrong-view",
+    "detail": "expected c8a5d83fa9262d3b94b5c9b7e9c9e7842042d457a2342fdecd327e87a07bf5c7, got 31c8a5d83fa9262d3b94b5c9b7e9c9e7842042d457a2342fdecd327e87a07bf5"
+   },
+   {
+    "id": "mainnet-standard-1",
+    "kind": "wrong-integrated",
+    "detail": "expected 4CVNcS6n8rm144WuP6F9rpZLywFStoJFkGNkRQbihTLP9KxyNboNZmEAy1YTtjtdsCP6nhVbQGRpaeGTLk1nnGk4aHbMpDfsNnxU4WdYCX, got 4BNF4QqmQyGMQZkv9W62cV7z5c9ENsVfNAvrixRSWpiWdqAQXQdnib78ZpE2mRfkcYfizni8MMmLw91QKWj2dMirhyrJTMLZM6kU1aEGfa"
+   },
+   {
+    "id": "mainnet-standard-2",
+    "kind": "wrong-spend",
+    "detail": "expected 345bc70d058528b13848e5a08e1745056333047b366e30f0ae6c6f5be7a11044, got 01345bc70d058528b13848e5a08e1745056333047b366e30f0ae6c6f5be7a110"
+   },
+   {
+    "id": "mainnet-standard-2",
+    "kind": "wrong-view",
+    "detail": "expected 21409a0f3372854093c799ba5fef0640a26f035ec2ea8c0b1c821e194f7d731f, got 4421409a0f3372854093c799ba5fef0640a26f035ec2ea8c0b1c821e194f7d73"
+   },
+   {
+    "id": "mainnet-standard-2",
+    "kind": "wrong-integrated",
+    "detail": "expected 4DJrxLqTqhhWeFmg3uuBsi1uGQ3hmzw59hFuox2TkKu9CPwpyTk9zX6BoUrvXT4RvDBp351yU5mmM2ro4QLz6ane6BnMUc71Dr4Tyb6sxz, got 4BNRpSdhVSC7omRdyQzw66CYbFm9wauGq9BnHrPEvrfA3ioWTWC3boXPHiQCHGYiPg23f6j1CNujXQRbbRyE321zLEgreQtSJKWTzTpjia"
+   },
+   {
+    "id": "mainnet-standard-3",
+    "kind": "wrong-spend",
+    "detail": "expected 700c66af94365f876b96681297c14dc40bdaaaad80736663a90cd90bd7c07e7e, got 01700c66af94365f876b96681297c14dc40bdaaaad80736663a90cd90bd7c07e"
+   },
+   {
+    "id": "mainnet-standard-3",
+    "kind": "wrong-view",
+    "detail": "expected 093892ea620df8960dde6a6d9731c50b07cecf35115c379a82b44b0fb967bdee, got 7e093892ea620df8960dde6a6d9731c50b07cecf35115c379a82b44b0fb967bd"
+   },
+   {
+    "id": "mainnet-standard-3",
+    "kind": "wrong-integrated",
+    "detail": "expected 4Fa4FzKMNsxPekHCBxT14YZnttuPWEbedHfq9z5WHRzdN5i2FXb1dgsS6iP6H4jjg82r1ZW73sRT4SqwsPjvUf5vgowbMhc76E8U2HpVLV, got 4BNwYReVENqGykYmZMhaYQE1RhA7sfyaAJ8JfB4TM8H5NA8mthPWv5AiabdSJi3RmSZxZkv76VZfHAJRbrUHPH82Ycadg9UwJ7nU4ZbNqL"
+   },
+   {
+    "id": "mainnet-integrated-0",
+    "kind": "wrong-base",
+    "detail": "expected bxdsBMHpQR3Sr7uRuNAuNCCBYGDVvBskiF4GnV668dA8UEpMknGw46eNJ5aa5vgdWF143dca1mPHp8tmJaJw2sPy33xpHtfJh, got c7kivsrP8PbPdHiEE97w6ydSd11pVBDc72cw1gy7xr9wdFgK3k1qAZUEL5rYMXcqrFEScbziNuPDG8y5CZf6ZFQqSmnPMib"
+   },
+   {
+    "id": "mainnet-integrated-1",
+    "kind": "wrong-base",
+    "detail": "expected bxc3hnRUwoYMQZkv9W62cV7z5c9ENsVfNAvrixRSWpiWdqAQXQdnib78ZpE2mRfkcYfizni8MMmLw91QKWj2dMir37PdKGtWw, got byjBFogVfh3144WuP6F9rpZLywFStoJFkGNkRQbihTLP9KxyNboNZmEAy1YTtjtdsCP6nhVbQGRpaeGTLk1nnGk4PY3hhLa"
+   },
+   {
+    "id": "mainnet-integrated-2",
+    "kind": "wrong-base",
+    "detail": "expected bxcETpDR2GU7omRdyQzw66CYbFm9wauGq9BnHrPEvrfA3ioWTWC3boXPHiQCHGYiPg23f6j1CNujXQRbbRyE321z1zL3vKPAt, got bzYfbiRBNXyWeFmg3uuBsi1uGQ3hmzw59hFuox2TkKu9CPwpyTk9zX6BoUrvXT4RvDBp351yU5mmM2ro4QLz6ane4b2L39Q"
+   },
+   {
+    "id": "mainnet-integrated-3",
+    "kind": "wrong-base",
+    "detail": "expected bxckBoECmD7GykYmZMhaYQE1RhA7sfyaAJ8JfB4TM8H5NA8mthPWv5AiabdSJi3RmSZxZkv76VZfHAJRbrUHPH822daiPtCx5, got c2oruMu4uiEPekHCBxT14YZnttuPWEbedHfq9z5WHRzdN5i2FXb1dgsS6iP6H4jjg82r1ZW73sRT4SqwsPjvUf5vTvYR4F6"
+   },
+   {
+    "id": "prefix-209-one-byte",
+    "kind": "accepts-invalid",
+    "detail": "prefix 209 written as one byte instead of the varint d1 01"
+   },
+   {
+    "id": "payload-short",
+    "kind": "accepts-invalid",
+    "detail": "correct checksum, view key one byte short"
+   },
+   {
+    "id": "key-spend-off-curve",
+    "kind": "accepts-invalid",
+    "detail": "spend key is not a curve point"
+   },
+   {
+    "id": "key-view-off-curve",
+    "kind": "accepts-invalid",
+    "detail": "view key is not a curve point"
+   },
+   {
+    "id": "key-not-canonical",
+    "kind": "accepts-invalid",
+    "detail": "spend key y coordinate is p + 1"
+   }
+  ]
+ }
+}
